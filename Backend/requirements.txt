@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+langchain
+langgraph
+chromadb
+sentence-transformers
+redis
+pymongo
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+pypdf
+python-docx
+aiofiles
+motor
